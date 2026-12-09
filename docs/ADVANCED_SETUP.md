@@ -57,3 +57,10 @@ One-Click deploy Dify to AKS with [Azure Devops Pipeline Helm Chart by @LeoZhang
 ### Using Sealos for Deployment
 
 Deploy Dify with one click using the [Sealos App Store](https://sealos.io/products/app-store/dify/)
+
+### Using Weeny Cloud for Deployment
+
+[Deploy Dify Community Edition on Weeny Cloud](https://weeny.cloud/deploy/dify)
+with PostgreSQL and pgvector, Redis, and the code sandbox. Use a server with at
+least 4 GiB of RAM and 12 GiB of free disk space. Open the private HTTPS address
+to complete owner setup.
